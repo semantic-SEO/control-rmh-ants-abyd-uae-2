@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/control-rmh-ants-abyd-uae-2/sitemap.xml
